@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-success navbar-dark sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">E-SANTRI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto"> <!-- ms-auto agar menu bergeser ke kanan -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fitur">Fitur</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Hubungi Kami</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- SECTION -->
+    <div id="home" class="container my-5 text-center text-md-start">
+        <div class="row align-items-center">
+            <div class="col-6">
+                <h1 class="display-4 fw-bold text-success">Kartu Digital E-Santri</h1>
+                <p class="lead text-muted">Solusi praktis belanja non-tunai yang aman, nyaman, dan terintegrasi di
+                    lingkungan pondok pesantren yayasan.</p>
+                <a href="#fitur" class="btn btn-success btn-lg">Pelajari Fitur</a>
+            </div>
+        </div>
+    </div>
+    <!-- KEUNGGULAN -->
+    <div id="fitur" class="container my-5">
+        <h2 class="text-center fw-bold mb-4 text-success">Keunggulan E-Santri</h2>
+        <div class="row g-4 justify-content-center">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold text-success">Aman & Cashless</h5>
+                        <p class="card-text text-muted">Santri tidak perlu membawa uang fisik di asrama, mengurangi
+                            risiko kehilangan uang tunai.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold text-success">Top Up Praktis</h5>
+                        <p class="card-text text-muted">Pengisian saldo kartu dapat dilakukan dengan mudah melalui
+                            petugas administrasi sekretariat yayasan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold text-success">Laporan Ringkas</h5>
+                        <p class="card-text text-muted">Mutasi dan riwayat belanja berkala dapat dipantau dan
+                            diinformasikan langsung kepada wali santri.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- FAQ -->
+    <div id="faq" class="container my-5" style="max-width: 800px;">
+        <h2 class="text-center fw-bold mb-4 text-success">Pertanyaan Umum (FAQ)</h2>
+        <div class="accordion" id="accordionFAQ">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Bagaimana jika kartu E-Santri hilang?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionFAQ">
+                    <div class="accordion-body">
+                        Santri bisa langsung melapor ke bagian sekretariat pondok untuk memblokir kartu lama dan
+                        menerbitkan kartu baru dengan sisa saldo yang sama.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Apakah ada batas maksimal saldo kartu?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                    <div class="accordion-body">
+                        Batas maksimal pengisian saldo disesuaikan dengan kebijakan yayasan pondok pesantren demi
+                        mengontrol pengeluaran belanja harian santri.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- HUBUNGI KAMI -->
+    <div id="kontak" class="container my-5" style="max-width: 600px;">
+        <div class="card p-4 shadow-sm">
+            <h3 class="text-center fw-bold mb-4 text-success">Hubungi Layanan Pengurus</h3>
+            <form onsubmit="alert('Pesan berhasil terkirim!'); return false;">
+                <div class="mb-3">
+                    <label for="inputNama" class="form-label fw-semibold">Nama Wali Santri</label>
+                    <input type="text" class="form-control" id="inputNama" placeholder="Masukkan nama lengkap Anda"
+                        required>
+                </div>
+                <div class="mb-3">
+                    <label for="inputPesan" class="form-label fw-semibold">Pesan atau Keluhan</label>
+                    <textarea class="form-control" id="inputPesan" rows="4"
+                        placeholder="Tuliskan detail laporan atau pertanyaan Anda di sini..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-success w-100 fw-bold">Kirim Laporan</button>
+            </form>
+        </div>
+    </div>
+    <!-- HUBUNGI KAMI -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0 small">&copy; 2026 E-Santri Yayasan Pondok Pesantren. Proyek Tugas UAS TIK.</p>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
